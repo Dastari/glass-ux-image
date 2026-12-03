@@ -19,7 +19,7 @@ import sampleUrl from './assets/sample.png?url';
 import './workspace-page.css';
 import { createId } from "glass-ux-image/core";
 
-const shortcutOverrides={"edit.undo":"alt+z","view.pan":"p"};
+const shortcutOverrides={"edit.undo":"alt+z","view.pan":"p","workspace.commands":"mod+shift+p"};
 // Select leads, as Photoshop's Move tool does: first in the rail and active when a picture opens.
 const tools=[...new Map([select,...standard,...advanced,filesTool,exportTool,batchTool,infoTool].map(t=>[t.id,t])).values()];
 /**

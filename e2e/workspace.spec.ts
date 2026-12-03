@@ -102,6 +102,16 @@ test('host key overrides disable the old binding and change hold-to-pan without 
   await page.keyboard.down('p');await expect(page.locator('.gi-image-editor')).toHaveAttribute('data-pan-held','');
   await page.keyboard.up('p');await expect(page.locator('.gi-image-editor')).not.toHaveAttribute('data-pan-held','');
   await page.keyboard.down('Space');await expect(page.locator('.gi-stage')).not.toHaveAttribute('data-panning','');await page.keyboard.up('Space');
+  // The command palette follows the host's binding: Glass UX's own Ctrl+K listener defers to the keymap.
+  const palette=page.getByRole('dialog',{name:'Command palette'});
+  await page.locator('.gi-stage').focus();await page.keyboard.press('Control+k');await page.waitForTimeout(300);await expect(palette).toHaveCount(0);
+  await page.keyboard.press('Control+Shift+p');await expect(palette).toBeVisible();
+});
+
+test('Ctrl+K opens the command palette once',async({page})=>{
+  await ready(page);await page.locator('.gi-stage').focus();await page.keyboard.press('Control+k');
+  const palette=page.getByRole('dialog',{name:'Command palette'});await expect(palette).toBeVisible();await page.waitForTimeout(300);await expect(palette).toBeVisible();
+  await page.keyboard.press('Escape');await expect(palette).toHaveCount(0);
 });
 for(const kit of ['basic','standard','advanced'])test(`PhotoEditor accepts ${kit} kit with reachable tools`,async({page})=>{
   await page.goto(`/?view=editor&kit=${kit}`);await expect(page.locator('.gi-photo-stage canvas')).toHaveCount(1);

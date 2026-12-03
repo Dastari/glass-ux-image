@@ -177,7 +177,7 @@ export function ImageEditorView(props:ImageEditorViewProps){
   // Tool keys are applied where the workspace groups them (Shift cycles a group), so they stay out of the keymap.
   const keymap=useMemo<Keymap>(()=>Object.fromEntries(Object.entries(shortcuts??{}).filter(([id])=>!id.startsWith('tool.')).map(([id,keys])=>[`imageEditor.${id}`,keys===null?[]:typeof keys==='string'?[keys]:keys])),[shortcuts]);
   useEffect(()=>{editor.registerTools(tools);},[editor,tools]);
-  return <MessagesProvider messages={{"imageEditor.workspace":props.labels}}><ImageEditorProvider editor={editor}><ActionProvider><KeymapProvider keymap={keymap}><PaletteProvider><WorkspaceContext.Provider value={props}><Workspace/></WorkspaceContext.Provider></PaletteProvider></KeymapProvider></ActionProvider></ImageEditorProvider></MessagesProvider>;
+  return <MessagesProvider messages={{"imageEditor.workspace":props.labels}}><ImageEditorProvider editor={editor}><ActionProvider><KeymapProvider keymap={keymap}><PaletteProvider keymapId="imageEditor.workspace.commands"><WorkspaceContext.Provider value={props}><Workspace/></WorkspaceContext.Provider></PaletteProvider></KeymapProvider></ActionProvider></ImageEditorProvider></MessagesProvider>;
 }
 function Workspace(){
   const props=useWorkspace(),{editor,tools,title,labels,slots={},commands=NO_COMMANDS}=props;

@@ -7,7 +7,7 @@ owns saving, transport and persistence.
 Install Glass UX and this package from their GitHub releases. glass-ux-image 0.3.2 needs glass-ux 0.19:
 
 ```sh
-pnpm add https://github.com/Dastari/glass-ux/releases/download/v0.19.19/glass-ux-0.19.19.tgz
+pnpm add https://github.com/Dastari/glass-ux/releases/download/v0.19.21/glass-ux-0.19.21.tgz
 pnpm add https://github.com/Dastari/glass-ux-image/releases/download/v0.3.2/glass-ux-image-0.3.2.tgz
 ```
 
