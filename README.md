@@ -4,11 +4,11 @@ Image editing components and a tiled image engine for [Glass UX](https://github.
 Use a plain control, a photo editor, a workspace, public hooks or the headless engine. The host
 owns saving, transport and persistence.
 
-Install Glass UX and this package from their GitHub releases. glass-ux-image 0.3.2 needs glass-ux 0.19:
+Install Glass UX and this package from their GitHub releases. glass-ux-image 0.3.3 needs glass-ux 0.19:
 
 ```sh
 pnpm add https://github.com/Dastari/glass-ux/releases/download/v0.19.21/glass-ux-0.19.21.tgz
-pnpm add https://github.com/Dastari/glass-ux-image/releases/download/v0.3.2/glass-ux-image-0.3.2.tgz
+pnpm add https://github.com/Dastari/glass-ux-image/releases/download/v0.3.3/glass-ux-image-0.3.3.tgz
 ```
 
 Glass UX, React and React DOM are peer dependencies, so a project that uses both packages carries one copy of
