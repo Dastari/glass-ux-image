@@ -7,7 +7,7 @@
     "build": "vite build"
   },
   "dependencies": {
-    "glass-ux": "https://github.com/Dastari/glass-ux/releases/download/v0.19.28/glass-ux-0.19.28.tgz",
+    "glass-ux": "https://github.com/Dastari/glass-ux/releases/download/v0.19.29/glass-ux-0.19.29.tgz",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },

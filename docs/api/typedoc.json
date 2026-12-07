@@ -207920,7 +207920,7 @@
 		},
 		{
 			"kind": "code",
-			"text": "```sh\npnpm add https://github.com/Dastari/glass-ux/releases/download/v0.19.28/glass-ux-0.19.28.tgz\npnpm add https://github.com/Dastari/glass-ux-image/releases/download/v0.3.3/glass-ux-image-0.3.3.tgz\n```"
+			"text": "```sh\npnpm add https://github.com/Dastari/glass-ux/releases/download/v0.19.29/glass-ux-0.19.29.tgz\npnpm add https://github.com/Dastari/glass-ux-image/releases/download/v0.3.3/glass-ux-image-0.3.3.tgz\n```"
 		},
 		{
 			"kind": "text",
